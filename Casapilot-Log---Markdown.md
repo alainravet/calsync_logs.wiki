@@ -1,6 +1,6 @@
 ##TODO :
 [ ] fix splitter  - @alain  
-[ ] fix converter  - @alain  
+[ ] fix converter  - @alainravet  
 [ ] check ibridge result  - by Lisbonne  
 
 
