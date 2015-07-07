@@ -1,3 +1,3 @@
 Welcome to the calsync_logs wiki!
 
-* [Casapilot log]
+* [Casapilot](https://github.com/alainravet/calsync_logs/wiki/Casapilot-Log---Markdown)
